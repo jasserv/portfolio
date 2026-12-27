@@ -1,0 +1,10 @@
+{
+ "id":"./","name":"Amir Vergara · Engineering Portfolio","short_name":"Amir Vergara",
+ "start_url":"./","scope":"./","display":"standalone","background_color":"#f2f3f6","theme_color":"#17181b",
+ "description":"Four interactive engineering projects with offline simulations and project evidence.",
+ "icons":[
+  {"src":"av-192.png","type":"image/png","sizes":"192x192","purpose":"any"},
+  {"src":"av-512.png","type":"image/png","sizes":"512x512","purpose":"any"},
+  {"src":"av-512.png","type":"image/png","sizes":"512x512","purpose":"maskable"}
+ ]
+}
